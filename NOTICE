@@ -1,0 +1,4 @@
+Ideas in this repository are adapted (re-written in original wording, not copied) from:
+- pstack by Lauren Tan (cursor/plugins, MIT): babysit loop discipline, interrogate proof-gating, teach, sharpen.
+- mattpocock/skills (MIT): PR body structure, grilling in rounds, tracer-bullet tickets, design-it-twice, deletion test, diagnose feedback-loop-first.
+`bro` is an independent rewrite; the upstream repo declares no license, so no text was reused.
