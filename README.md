@@ -25,11 +25,12 @@ Manual = you type it. Auto = Claude may load it when the description matches.
 | `diagnose` | auto | Debug with a failing loop first |
 | `/interrogate` | manual | Strict review; only proven findings; report only |
 | `/tighten` | manual | Stricter simplify; tests stay green; shows line delta |
+| `/deslop` | manual | Cuts AI slop and stale docs in a diff or a whole repo; proves each cut; reports line delta |
 | `teach` | auto | Explain how code works, then quiz you |
 | `/retro` | manual | Turn session friction into durable fixes |
 
 ## Workflow
-`sharpen` -> `grill` -> `design-codebase` -> `to-plan` -> build (`diagnose` when stuck) -> `tighten` -> `interrogate` -> `pr` -> `babysit` -> `teach` -> `retro`
+`sharpen` -> `grill` -> `design-codebase` -> `to-plan` -> build (`diagnose` when stuck) -> `tighten` -> `deslop` -> `interrogate` -> `pr` -> `babysit` -> `teach` -> `retro`
 
 ## Adding a skill
 Folder `skills/<group>/<name>/SKILL.md`, frontmatter `name` equal to the folder, a trigger-style `description`. Test it first on a scenario without the skill, note how it fails, write the skill to fix that, rerun.
