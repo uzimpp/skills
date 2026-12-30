@@ -1,0 +1,4 @@
+.DS_Store
+*-workspace/
+.scratch/
+__pycache__/
