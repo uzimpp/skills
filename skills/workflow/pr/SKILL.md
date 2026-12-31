@@ -1,21 +1,21 @@
 ---
 name: pr
-description: Use when writing a pull request body or description. Produces Summary, Evidence, and Merge Danger sections and nothing else.
+description: Use when writing or opening a pull request or merge request. Follows the repo's template and puts real, measured evidence in a short body.
 ---
 
-Write the PR body from the actual diff (`git diff <base>...HEAD`, `git log <base>..HEAD`). Read it first; never describe changes you have not seen. Output exactly three sections, no preamble, no closing remarks, brief prose.
+1. Identify the actual PR/MR base from the repo or existing request. Run `git fetch`, then `git diff <base>...HEAD` and `git log <base>..HEAD` using its current remote ref. Check for missing base and upstream commits and local uncommitted changes. If fetch fails, say freshness is unverified. Never describe changes you have not seen or include uncommitted work as shipped.
+2. Find the template: `.github/` (`pull_request_template.md`, `PULL_REQUEST_TEMPLATE/`), the repo root, `docs/`, or `.gitlab/merge_request_templates/`. If there is one, keep its headings and checklist, and tick only what was done.
+3. Without a template, use:
+   - **Summary:** what changed and why, 2 to 4 sentences. Add one small diagram or tree only if it is clearer than words.
+   - **Evidence:** real results.
+   - **Risk:** can it be undone (a revert is enough, or why not: migration, public API, data format, deleted data), and what breaks if it is wrong.
+4. Evidence is output you actually got. Prefer numbers in a small table:
 
-## Summary
-One visual, whichever is the smallest that makes the key point clear: a pseudocode block, call tree, file tree, Mermaid diagram, or a short diff. Add at most two sentences of "why". Use the repo's own vocabulary.
+   | Check | Before | After |
+   |---|---|---|
 
-## Evidence
-`**Before:** ...` and `**After:** ...`.
-- Best: screenshot or recording for UI.
-- Next best: real command output (the exact test that failed before and passes after).
-- Evidence must be output you actually ran. If you have none, run the check now. If it cannot be run (e.g. the toolchain is not installed), the section is exactly `Not verified: <reason>` and nothing more. For brand-new behavior, Before may be "did not exist". Never invent or paraphrase output.
+   Use a screenshot or recording for UI. If something was not run, write `Not verified: <reason>`. Never invent or estimate a number.
 
-## Merge Danger
-- `**Door:**` one-way (migration, public API, data format, deleted data) or two-way (revert is clean).
-- `**Blast Radius:**` one word: who or what breaks if it is wrong (e.g. checkout, nightly-job, nothing).
+Title: imperative, under 70 characters, following the repo's commit style. Keep it short: no filler, no file-by-file retelling, no log dumps, no praise of the change.
 
-Title: imperative, under 70 characters, says what changed. Create the PR with `gh pr create` only if the user asked; otherwise print the body.
+Open it with `gh pr create` or `glab mr create` only if the user asked. Otherwise print the title and body. Preserve linear history; do not merge the base into the branch. Commit and push only when authorized, using repo commit guidance or Conventional Commits if none exists. Ask before any force push.

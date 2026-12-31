@@ -3,50 +3,17 @@ Credits and attribution
 All adapted material in this repository is rewritten in original wording and structure. No upstream skill body is copied verbatim. Ideas, workflows, and concepts are credited below.
 
 1. pstack, by Lauren Tan (https://github.com/cursor/plugins/tree/main/pstack, MIT license)
-   Adapted concepts by skill:
-   - sharpen: "deeper, not bigger" prompt rewrite with expert practice, raw material, named methods, and an outside check.
-   - unslop: AI-slop pattern catalog (slash constraints on dashes, AI vocabulary, forced triads, bold labels, filler, metaphors) plus technical-writing layers (one Diataxis mode per doc, Google developer style sentences, simplified technical English instruction rules, Global English disambiguation).
-   - bro: plain restatement and goal-restatement ideas (pstack `in-your-own-words`). See note 5 below on `bro` wording.
-   - interrogate: `blast-radius` reference (wire formats, cross-language callers, teardown timing, proving the one fact a change is safe because of).
-   - tighten / deslop: simplicity cuts, pstack `no-comments` (kill narration comments, turn constraint warnings into checks), and Cursor team kit `deslop` idea (see note 3).
-   - diagnose: attack-the-premise after failed fixes, root-cause over guard fixes, `benchmark-checklist` and explain-the-number performance checks, runtime and trace forensics.
-   - verify: pstack `create-verification-skill` and `maintain-verification-skill` (project-local verification skill layout and feature map).
-   - codebase-design: pstack `architect` (trace systems, fix data shape, one owner per piece of state, minimize caller knowledge).
-   - teach: pstack `how` (runtime mental model), `why` (git and PR history with quoted sources and labeled inference), and progressive build-up diagrams.
-   - research / recall / ketchup: adapted respectively from pstack research-style citation discipline where used, `recall` (past-session and PR archaeology), and `ketchup` (since-last-message recap plus decidable waiting items).
-   - retro: `reflect` (six-month durability filter, trigger-description tuning), `correct` (recurring mistake classes backed by failing checks), `no-prose` (prune doc restatements of code), and `automate-me` (recurring personal workflows into skills).
-   - swarm: coverage matrix, worktree isolation, structured worker verdicts (`swarm`).
-   - arena: N-candidate build-offs against a rubric with a best-base plus graft merge (`arena`).
-   - poteto-mode: 22 engineering principles distilled into one reference, `figure-it-out` falsifiable-done loop, and `show-me-your-work` TSV decision logging and audit.
+   sharpen (deeper, not bigger), bro (restating), diagnose and optimize (testing the assumption, checking numbers), deslop (comment removal, simplicity), recall (history search), catch-up (recap with items waiting on the user), teach.
 
-2. pstack-claude Claude Code port, by Michael Denyer (https://github.com/michael-denyer/pstack-claude, MIT license)
-   Adapted port-specific ideas:
-   - pr: reviewer-friendly diff ordering and small reviewable PR guidance (`make-pr-easy-to-review`).
-   - babysit: CI log fetching, failed-check rerun mechanics, and review-thread triage commands (`fix-ci`, `get-pr-comments`).
-   - merge-conflicts: conflict triage and verification notes (`fix-merge-conflicts`).
+2. pstack-claude, by Michael Denyer (https://github.com/michael-denyer/pstack-claude, MIT license)
+   pr (reviewer-friendly bodies), babysit (CI and review-thread handling), implement (merge conflict notes).
 
 3. Cursor team kit `deslop`
-   The idea of a dedicated pre-review pass that strips AI slop from code, comments, and docs. Rewritten in original wording.
+   The idea of a cleanup pass for AI slop.
 
 4. mattpocock/skills, by Matt Pocock (https://github.com/mattpocock/skills, MIT license)
-   Adapted concepts by skill:
-   - grill: design-tree frontier rounds, recommended answers, facts looked up rather than asked (`grilling`).
-   - domain-modeling: glossary-only `GLOSSARY.md` rules and three-part ADR threshold (`domain-modeling`, glossary and ADR formats).
-   - to-plan: no-reinterview spec synthesis with highest test seam and what it catches or misses (`to-spec`), tracer-bullet vertical slices, blocking edges, expand/migrate/contract for wide refactors, ticket-size quiz (`to-tickets`).
-   - wayfinder: destination map, decision tickets by type, fog vs ticket test, one ticket per session (`wayfinder`).
-   - implement: ticket-by-ticket execution and independent frontier implementation on an integration branch (`implement`, `implement-spec`).
-   - tdd: red-green vertical slices through public interfaces, seam confirmation, anti-tautology and mocking rules (`tdd`).
-   - diagnose: feedback-loop-first debugging and red-green regression lock (`diagnosing-bugs`).
-   - pr: Summary (one smallest visual) / Evidence (before and after) / Merge Danger (door and blast radius) body structure (`pr`), and two-axis Standards + Spec review split (`code-review`) used in `interrogate`.
-   - interrogate: Fowler code smells checklist (`code-review` reference material) and two-axis reporting kept separate.
-   - codebase-design: deep-module vocabulary, depth vs shallowness, deletion test, two-adapters rule, design-it-twice parallel designs, and git-hotspot architecture survey (`codebase-design`, `improve-codebase-architecture`).
-   - prototype: throwaway logic HTML state walk and `?variant=` UI switcher (`prototype`).
-   - handoff: compact handoff file linking artifacts instead of copying them (`handoff`).
-   - research: primary sources with exact short quotes and citations written to a markdown file (`research`).
-   - merge-conflicts: preserve both sides' intent from primary sources, never `--abort`, run checks (`resolving-merge-conflicts`).
-   - retro: environment-over-code improvements and writing-for-agents guidance on frontmatter descriptions, progressive disclosure, and skill mechanics (`retro`, `writing-for-agents`).
-   - ask: skill router with help-vs-work split and context phase-boundary decision tree (`ask-matt` and `PHASE-BOUNDARIES.md`).
+   grill, domain-modeling, glossary, to-plan, implement (including test-first rules), diagnose, pr, peer-review (standards and spec checks, code smells), design-codebase, poc, research, handoff, triage, retro, ask-begin (router and context decisions).
 
-5. PR summary visuals (`show-me`) and `bro` licensing notes
-   - The visual-first PR summary concept surfaced through Matt Pocock's `pr` skill credits Dex Horthy and Humanlayer's `show-me` skill (https://github.com/humanlayer/skills). No license is asserted for `show-me` here; `pr/references/visuals.md` is original text describing visual choices (pseudocode, call tree, component tree, file tree, mermaid, focused diff).
-   - `bro` is an independent rewrite. The upstream `bro` source this idea came from declares no license, so no text from it is reproduced in this repository.
+5. The visual-first PR summary concept surfaced through Matt Pocock’s `pr` credits Dex Horthy and Humanlayer’s `show-me` (https://github.com/humanlayer/skills). No license is asserted for `show-me` here; the guidance is independently written.
+
+6. `bro` is an independent rewrite. The upstream source of the idea declares no license, so no text from it is reproduced.

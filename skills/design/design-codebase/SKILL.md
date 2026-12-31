@@ -1,15 +1,15 @@
 ---
 name: design-codebase
-description: Design a project's or module's structure by producing several alternative layouts and comparing them in plain words. Use when starting a project, adding a major feature, or the user asks how to structure code.
+description: Design a project's or module's structure by producing several alternative layouts and comparing them in plain words. Use when starting a project, adding a major feature, refactoring or redesigning a codebase, or when the user asks how to structure code.
 ---
 
 Goal: the user chooses a structure knowing the trade-offs. No code until they choose.
 
 ## 1. Ground (max 3 questions, look up the rest)
-Learn: what it does, who calls it, what will change most, language/stack, team size, scale. Read existing code if any. Recommend answers to your own questions.
+Learn: what it does, who calls it, what will change most, language/stack, team size, scale. Read existing code if any. For a redesign, first find where it hurts: files that change often or together (`git log`), and keep the current layout as a fourth option in the comparison, with the steps to migrate. Recommend answers to your own questions.
 
 ## 2. Design three, independently
-If you cannot spawn agents, say so and design the three yourself, keeping them genuinely different. Otherwise spawn 3 fresh subagents in parallel (Agent tool, `model: sonnet`), each given the same brief but a different constraint:
+If delegation is available and authorized, use independent subagents with the same brief and different constraints. Use the current model unless the user selects another. Otherwise design the alternatives yourself and disclose that they were not independently produced:
 - **A Minimal:** fewest files, fewest concepts, entry points kept to 1-3.
 - **B Flexible:** easy to swap parts (database, API, strategy) later.
 - **C Common-caller:** optimised for the most frequent change or use case.

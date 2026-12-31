@@ -29,4 +29,5 @@ Rules:
 - Order by dependency. T1 is the tracer bullet: the thinnest path that runs from entry point to output (e.g. the CLI command plus one library call), nothing else.
 - Size each ticket to finish in one focused session. Split if larger.
 - Wide renames/migrations use expand, migrate, contract rather than one slice.
+- The Markdown file is the source of truth and must be readable by someone who was not in the chat. If asked for a shareable page, render it as a single HTML file beside it; publish it only if asked.
 - Do not write implementation code. Stop after writing and ask the user to review the plan, unless they already said to continue into implementation.
