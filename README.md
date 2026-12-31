@@ -4,12 +4,55 @@
 
 ## Workflow
 
-```text
-not sure where to start   ask-begin
-plan    sharpen (if unclear) -> grill -> design-codebase (if needed) -> to-plan -> implement
-bug     diagnose
-speed   optimize
-finish  peer-review -> deslop -> pr -> babysit
+```mermaid
+flowchart TD
+    begin(["ask-begin: not sure where to start"])
+
+    subgraph plan["Plan"]
+        sharpen -->|goal is clear| grill
+        grill -->|architecture involved| design["design-codebase"]
+        grill --> toplan["to-plan"]
+        design --> toplan
+    end
+
+    subgraph support["While planning"]
+        research
+        poc
+        domain["domain-modeling"]
+        glossary
+    end
+
+    subgraph work["Build and fix"]
+        implement
+        diagnose["diagnose: broken"]
+        optimize["optimize: too slow"]
+    end
+
+    subgraph finish["Finish"]
+        review["peer-review"] --> deslop --> pr --> babysit
+    end
+
+    subgraph anytime["Any time"]
+        catchup["catch-up"]
+        handoff
+        recall
+        bro
+        unslop
+        teach
+        retro["retro: end of session"]
+    end
+
+    begin -->|vague idea| sharpen
+    begin -->|fairly clear| grill
+    begin -->|bug| diagnose
+    begin -->|speed| optimize
+    triage["triage: incoming issues"] --> diagnose
+    triage --> implement
+    support -.-> plan
+    toplan --> implement
+    implement --> review
+    diagnose --> review
+    optimize --> review
 ```
 
 ## Skills
