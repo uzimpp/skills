@@ -18,7 +18,7 @@ Run lint, typecheck and tests, and record the results and line count. If they ca
 ## Docs
 - Check each claim against the code. When they disagree, decide which is wrong from tests, the request and history. Fix a stale doc. If the code looks wrong, report it rather than rewriting the doc to match a bug.
 - Keep each fact in one place. Remove stale files and broken links.
-- Rewrite AI-sounding prose with the `humanizer` skill when installed.
+- Rewrite AI-sounding prose with the `unslop` skill.
 
 ## How
 One kind of edit at a time, then rerun the checks. Never weaken a test that covers live code. No renames or reformatting of untouched code. Report bugs, do not fix them. Ask before removing a public API, stored data or anything others rely on.

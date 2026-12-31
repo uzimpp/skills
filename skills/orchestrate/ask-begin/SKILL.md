@@ -7,7 +7,7 @@ argument-hint: "[situation or question]"
 
 Recommend; do not start the work.
 
-If the user gave no situation, ask what they are trying to do, in one question. Read a skill's `SKILL.md` (`../../<group>/<name>/SKILL.md`) before describing it.
+If the user gave no situation, ask what they are trying to do, in one question. Read a skill's installed `SKILL.md` before describing it.
 
 ## Where to start
 
@@ -31,6 +31,7 @@ If the user gave no situation, ask what they are trying to do, in one question. 
 | Where are we now | `catch-up` |
 | What did we do before | `recall` |
 | Too jargony | `/bro` |
+| Writing sounds like AI | `unslop` |
 | Want to understand it | `teach` |
 | End of session | `/retro` |
 

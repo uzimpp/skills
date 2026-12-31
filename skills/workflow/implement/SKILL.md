@@ -23,7 +23,7 @@ Read applicable repo instructions, then run `git status` and `git fetch`. Identi
 - No code comments unless they state something the code cannot, such as a quirk in an outside system.
 - After two failed fixes built on the same assumption, stop and test the assumption with `diagnose`.
 - Merge or rebase conflicts: read what each side was trying to do, keep both intents, run the checks. Never `--abort` or discard a side without asking.
-- Commit or push only if asked. Before each authorized commit or push, fetch again and compare with the actual base and upstream. Preserve linear history: rebase rather than merge the base, preserve existing work, and ask before any force push. Follow repo commit guidance and recent style; otherwise use Conventional Commits. Write a specific imperative subject and a short body only when the reason or trade-off needs explaining. Stage only intended files and inspect the staged diff. Never claim checks that were not run.
+- Commit or push only if asked. Fetch first, stage only intended files and read the staged diff. Rebase, never merge the base; ask before a force push. Follow the repo's commit style, else Conventional Commits.
 - Long plan and a long context: stop at a ticket boundary and suggest `/handoff`.
 
 ## Finish

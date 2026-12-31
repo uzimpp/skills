@@ -1,6 +1,6 @@
 # Personal skills
 
-23 skills for Claude Code, Codex and OpenCode that follow one workflow. Design notes: [docs/DESIGN.md](docs/DESIGN.md). Credits: [NOTICE](NOTICE).
+24 skills for Claude Code, Codex and OpenCode that follow one workflow. Design notes: [docs/DESIGN.md](docs/DESIGN.md). Credits: [NOTICE](NOTICE).
 
 ## Workflow
 
@@ -39,10 +39,9 @@ finish  peer-review -> deslop -> pr -> babysit
 | `catch-up` | A | shows todo, doing, done and dropped |
 | `recall` | A | finds what happened in earlier sessions |
 | `bro` | M | says it again in plain words |
+| `unslop` | A | rewrites AI-sounding prose |
 | `teach` | A | explains code and checks you understood |
 | `retro` | M | proposes fixes after a session |
-
-For rewriting AI-sounding prose, install the separate `humanizer` skill.
 
 ## Install
 

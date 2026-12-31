@@ -16,7 +16,7 @@
 - Simplifying and cleanup are one skill, `deslop`.
 - Test-first work and real-app checks live inside `implement` and `diagnose`.
 - Merge conflicts are handled inside `implement`.
-- Prose rewriting uses the external `humanizer` skill.
+- Prose rewriting is `unslop`, kept short so it works in every harness.
 - There is no commit skill. Build and shipping skills include freshness, linear-history and commit-style guidance; persistent repo rules belong in `AGENTS.md` or `CLAUDE.md`. This update does not change global git settings or branch protection.
 
 ## Status
