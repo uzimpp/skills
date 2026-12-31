@@ -5,7 +5,7 @@ disable-model-invocation: true
 argument-hint: "[diff (default), path, or 'whole repo']"
 ---
 
-Behavior must not change. Scope is the diff against the base branch unless the user names paths or says "whole repo" (then one directory at a time).
+Behavior must not change. Scope is the diff against the base branch unless the user names paths or says "whole repo" (then one directory at a time). If the diff is empty (work already on the base branch), use the commits from this task, or ask which range.
 
 ## Baseline
 Run lint, typecheck and tests, and record the results and line count. If they cannot run, make only cuts that a search can prove safe.

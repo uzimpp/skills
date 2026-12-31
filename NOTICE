@@ -3,7 +3,7 @@ Credits and attribution
 All adapted material in this repository is rewritten in original wording and structure. No upstream skill body is copied verbatim. Ideas, workflows, and concepts are credited below.
 
 1. pstack, by Lauren Tan (https://github.com/cursor/plugins/tree/main/pstack, MIT license)
-   sharpen (deeper, not bigger), bro (restating), unslop (slop patterns), diagnose and optimize (testing the assumption, checking numbers), deslop (comment removal, simplicity), recall (history search), catch-up (recap with items waiting on the user), teach.
+   sharpen (deeper, not bigger), bro (restating), unslop (slop patterns), diagnose and optimize (testing the assumption, checking numbers), deslop (comment removal, simplicity), recall (history search), catch-up (recap with items waiting on the user), teach, create-verify (verification skill generator), optimize and poc (benchmark checks), peer-review (blast radius), teach (history).
 
 2. pstack-claude, by Michael Denyer (https://github.com/michael-denyer/pstack-claude, MIT license)
    pr (reviewer-friendly bodies), babysit (CI and review-thread handling), implement (merge conflict notes).
@@ -12,7 +12,7 @@ All adapted material in this repository is rewritten in original wording and str
    The idea of a cleanup pass for AI slop.
 
 4. mattpocock/skills, by Matt Pocock (https://github.com/mattpocock/skills, MIT license)
-   grill, domain-modeling, glossary, to-plan, implement (including test-first rules), diagnose, pr, peer-review (standards and spec checks, code smells), design-codebase, poc, research, handoff, triage, retro, ask-begin (router and context decisions).
+   grill, domain-modeling, glossary, to-plan, implement (including test-first rules), diagnose, pr, peer-review (standards and spec checks, code smells), design-codebase, poc, prototype, research, handoff, triage, retro, ask-begin (router and context decisions).
 
 5. The visual-first PR summary concept surfaced through Matt Pocock’s `pr` credits Dex Horthy and Humanlayer’s `show-me` (https://github.com/humanlayer/skills). No license is asserted for `show-me` here; the guidance is independently written.
 

@@ -1,6 +1,6 @@
 # Personal skills
 
-24 skills for Claude Code, Codex and OpenCode that follow one workflow. Design notes: [docs/DESIGN.md](docs/DESIGN.md). Credits: [NOTICE](NOTICE).
+26 skills for Claude Code, Codex and OpenCode that follow one workflow. Design notes: [docs/DESIGN.md](docs/DESIGN.md). Credits: [NOTICE](NOTICE).
 
 ## Workflow
 
@@ -18,12 +18,13 @@ flowchart TD
     subgraph support["While planning"]
         research
         poc
+        prototype
         domain["domain-modeling"]
         glossary
     end
 
     subgraph work["Build and fix"]
-        implement
+        createverify["create-verify: once per repo"] -.-> implement
         diagnose["diagnose: broken"]
         optimize["optimize: too slow"]
     end
@@ -70,6 +71,8 @@ flowchart TD
 | `to-plan` | A | writes a shareable plan in small tickets |
 | `research` | A | answers from primary sources with citations |
 | `poc` | A | compares options with fair, measured numbers |
+| `prototype` | A | builds a throwaway version to try and choose |
+| `create-verify` | M | records how to run and check a repo's app |
 | `implement` | M | builds the tickets, tests them, checks the real app |
 | `diagnose` | A | finds the cause of a bug before fixing it |
 | `optimize` | A | makes working code faster, with before and after |

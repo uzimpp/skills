@@ -1,6 +1,6 @@
 ---
 name: poc
-description: Run a proof of concept or compare options with fair, measured numbers. Use when the user asks for a POC, spike, benchmark, feasibility check, or which option is better. Also covers throwaway UI mock-ups.
+description: Run a proof of concept or compare options with fair, measured numbers. Use when the user asks for a POC, spike, benchmark, feasibility check, or which option is better.
 ---
 
 POC code is throwaway. Keep it apart from product code and label it.
@@ -14,7 +14,7 @@ POC code is throwaway. Keep it apart from product code and label it.
 Show these and the expected cost to the user if the run is expensive or the measures involve a preference.
 
 ## Run
-Warm up, repeat at least 5 times, alternate the order of options, and record median and spread. Check outputs are correct, since a fast wrong option loses. Keep one script that reproduces everything. Do not change the measures after seeing results; if one was wrong, say so and rerun all options.
+Warm up, repeat at least 5 times, alternate the order of options, and record median and spread. Count errors and check outputs are correct, since a fast wrong option loses. Confirm the timed work really happened (not cached, skipped or never awaited), and name what limits each option. Keep one script that reproduces everything. Do not change the measures after seeing results; if one was wrong, say so and rerun all options.
 
 ## Report
 | Option | Measure 1 | Measure 2 | Pass? |
@@ -22,5 +22,4 @@ Warm up, repeat at least 5 times, alternate the order of options, and record med
 
 Numbers only, no "faster" or "better" without them. Report how spread was calculated and the absolute and percentage difference from baseline. If the effect is within normal variation, call the result inconclusive and add runs when the decision warrants it; spread alone does not establish statistical significance. Say where the winner loses, what was not tested, and what result would flip the choice.
 
-## UI mock-ups
-When the question is how something should look or feel, build 3 clearly different versions that can be switched in one place. The user judges; do not invent scores.
+Trying how something looks or behaves is `prototype`.

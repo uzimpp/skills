@@ -20,6 +20,8 @@ If the user gave no situation, ask what they are trying to do, in one question. 
 | A word is being misread | `glossary` |
 | Need facts from docs or sources | `research` |
 | Need numbers to choose an option | `poc` |
+| Need to try how it looks or behaves | `prototype` |
+| No recorded way to run and check this app | `/create-verify` |
 | Decisions settled | `to-plan`, then `/implement` |
 | Bug, crash, flaky failure, regression | `diagnose` |
 | Works but too slow or heavy | `optimize` |

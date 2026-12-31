@@ -14,7 +14,7 @@ Read applicable repo instructions, then run `git status` and `git fetch`. Identi
 1. State the ticket and its `Verify` check.
 2. Test first where there is a good seam (a public function, endpoint, CLI or message): write one test, watch it fail for the right reason, write the least code that passes, repeat. Expected values come from the requirement, never from running the new code. Mock only what you do not own (network, clock, hardware). Where a test would be brittle, use a repeatable script or a real run.
 3. Run the focused test, then the full suite.
-4. **Check the real thing.** Open the UI and use it, run the CLI, or launch the node and read its topics and logs. A passing build or unit test is not proof that the behavior works. If you cannot run it, write `Not verified: <reason>`.
+4. **Check the real thing.** Use the repo's `verify` skill if it has one (`create-verify` writes it). Open the UI and use it, run the CLI, or launch the node and read its topics and logs. A passing build or unit test is not proof that the behavior works. If you cannot run it, write `Not verified: <reason>`.
 5. Update the ticket in the plan with status and evidence. Mark it done only when its required checks are satisfied; otherwise record what remains unverified or blocked.
 
 ## Rules
